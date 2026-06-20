@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WanderLust Travels – Explore India & Beyond</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <i class="fas fa-compass logo-icon"></i>
+        <span class="logo-text">WanderLust<span class="logo-accent">Travels</span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li class="dropdown">
+          <a href="#india">India <i class="fas fa-chevron-down"></i></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-col">
+              <h4>North India</h4>
+              <a href="#destinations">Kashmir</a>
+              <a href="#destinations">Leh Ladakh</a>
+              <a href="#destinations">Shimla Manali</a>
+              <a href="#destinations">Rajasthan</a>
+              <a href="#destinations">Uttarakhand</a>
+            </div>
+            <div class="dropdown-col">
+              <h4>South India</h4>
+              <a href="#destinations">Kerala</a>
+              <a href="#destinations">Andaman</a>
+              <a href="#destinations">Tamil Nadu</a>
+              <a href="#destinations">Goa</a>
+              <a href="#destinations">Karnataka</a>
+            </div>
+            <div class="dropdown-col">
+              <h4>East & West</h4>
+              <a href="#destinations">Meghalaya</a>
+              <a href="#destinations">Sikkim</a>
+              <a href="#destinations">Darjeeling</a>
+              <a href="#destinations">Madhya Pradesh</a>
+              <a href="#destinations">Gujarat</a>
+            </div>
+          </div>
+        </li>
+        <li class="dropdown">
+          <a href="#international">World <i class="fas fa-chevron-down"></i></a>
+          <div class="dropdown-menu dropdown-world">
+            <div class="dropdown-col">
+              <h4>Asia</h4>
+              <a href="#destinations">Thailand</a>
+              <a href="#destinations">Bali</a>
+              <a href="#destinations">Singapore</a>
+              <a href="#destinations">Malaysia</a>
+              <a href="#destinations">Vietnam</a>
+            </div>
+            <div class="dropdown-col">
+              <h4>Middle East & Europe</h4>
+              <a href="#destinations">Dubai</a>
+              <a href="#destinations">Switzerland</a>
+              <a href="#destinations">Italy</a>
+              <a href="#destinations">London</a>
+              <a href="#destinations">Bhutan</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#spiritual">Spiritual</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#contact" class="btn-book">Book Now</a>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-slider" id="heroSlider">
+      <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-tag">Discover India</span>
+          <h1>Majestic<br/><span class="hero-accent">Kashmir</span></h1>
+          <p>Paradise on Earth awaits you</p>
+          <a href="#search" class="btn-hero">Explore Now</a>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=1600&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-tag">Beach Paradise</span>
+          <h1>Beautiful<br/><span class="hero-accent">Bali</span></h1>
+          <p>Island of Gods & Serenity</p>
+          <a href="#search" class="btn-hero">Explore Now</a>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=1600&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-tag">Royal Heritage</span>
+          <h1>Colours of<br/><span class="hero-accent">Rajasthan</span></h1>
+          <p>Land of Kings & Culture</p>
+          <a href="#search" class="btn-hero">Explore Now</a>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1600&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-tag">Tropical Escape</span>
+          <h1>Exotic<br/><span class="hero-accent">Thailand</span></h1>
+          <p>Beaches, Culture & Nightlife</p>
+          <a href="#search" class="btn-hero">Explore Now</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-slider-controls">
+      <button class="slider-prev" id="sliderPrev"><i class="fas fa-chevron-left"></i></button>
+      <div class="slider-dots" id="sliderDots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+      <button class="slider-next" id="sliderNext"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== SMART SEARCH BAR ===== -->
+  <section class="search-section" id="search">
+    <div class="search-wrapper">
+      <h2 class="search-title">Find Your Perfect Trip</h2>
+      <div class="search-bar-container">
+        <div class="search-tabs">
+          <button class="tab-btn active" data-tab="all">All</button>
+          <button class="tab-btn" data-tab="india">India</button>
+          <button class="tab-btn" data-tab="international">International</button>
+          <button class="tab-btn" data-tab="spiritual">Spiritual</button>
+        </div>
+        <div class="search-inputs">
+          <div class="search-field">
+            <i class="fas fa-map-marker-alt"></i>
+            <input type="text" id="searchInput" placeholder="Search destination, e.g. Kashmir, Bali…" autocomplete="off"/>
+            <div class="search-suggestions" id="searchSuggestions"></div>
+          </div>
+          <div class="search-field">
+            <i class="fas fa-calendar-alt"></i>
+            <input type="date" id="travelDate" />
+          </div>
+          <div class="search-field">
+            <i class="fas fa-users"></i>
+            <select id="travelers">
+              <option value="">Travelers</option>
+              <option>1 Person</option>
+              <option>2 People</option>
+              <option>3-5 People</option>
+              <option>6-10 People</option>
+              <option>Group (10+)</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <i class="fas fa-tag"></i>
+            <select id="budget">
+              <option value="">Budget (₹)</option>
+              <option>Under ₹15,000</option>
+              <option>₹15,000 – ₹30,000</option>
+              <option>₹30,000 – ₹60,000</option>
+              <option>₹60,000 – ₹1,00,000</option>
+              <option>Above ₹1,00,000</option>
+            </select>
+          </div>
+          <button class="btn-search" id="searchBtn">
+            <i class="fas fa-search"></i> Search
+          </button>
+        </div>
+      </div>
+      <!-- Search Results Container -->
+      <div class="search-results" id="searchResults" style="display:none;">
+        <h3 id="searchResultsTitle"></h3>
+        <div class="results-grid" id="resultsGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats-section">
+    <div class="stats-container">
+      <div class="stat-item">
+        <span class="stat-num" data-target="21">0</span><span class="stat-plus">+</span>
+        <p>Years Experience</p>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="50000">0</span><span class="stat-plus">+</span>
+        <p>Happy Travellers</p>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="200">0</span><span class="stat-plus">+</span>
+        <p>Destinations</p>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="98">0</span><span class="stat-plus">%</span>
+        <p>Satisfaction Rate</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TOP DESTINATIONS ===== -->
+  <section class="destinations-section" id="destinations">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-eyebrow">Handpicked For You</span>
+        <h2 class="section-title">Top Selling Destinations</h2>
+        <p class="section-sub">Explore India's enchanting places — from tranquil seas to majestic mountains</p>
+      </div>
+      <div class="dest-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="beach">Beach</button>
+        <button class="filter-btn" data-filter="mountain">Mountain</button>
+        <button class="filter-btn" data-filter="heritage">Heritage</button>
+        <button class="filter-btn" data-filter="international">International</button>
+      </div>
+      <div class="destinations-grid" id="destinationsGrid">
+
+        <div class="dest-card" data-category="mountain">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Kashmir" loading="lazy"/>
+            <span class="dest-badge">Best Seller</span>
+            <div class="dest-overlay">
+              <a href="#contact" class="dest-explore-btn">Explore</a>
+            </div>
+          </div>
+          <div class="dest-info">
+            <div class="dest-top">
+              <h3>Kashmir</h3>
+              <span class="dest-rating"><i class="fas fa-star"></i> 4.9</span>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> North India</p>
+            <div class="dest-bottom">
+              <span class="dest-price">Starting ₹22,999</span>
+              <span class="dest-days">6 Days</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-card" data-category="mountain">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1449156721530-4880cf3e9a5d?w=600&q=80" alt="Leh Ladakh" loading="lazy"/>
+            <span class="dest-badge dest-badge-hot">Hot Deal</span>
+            <div class="dest-overlay">
+              <a href="#contact" class="dest-explore-btn">Explore</a>
+            </div>
+          </div>
+          <div class="dest-info">
+            <div class="dest-top">
+              <h3>Leh Ladakh</h3>
+              <span class="dest-rating"><i class="fas fa-star"></i> 4.8</span>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> North India</p>
+            <div class="dest-bottom">
+              <span class="dest-price">Starting ₹45,500</span>
+              <span class="dest-days">7 Days</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-card" data-category="mountain">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?w=600&q=80" alt="Shimla Manali" loading="lazy"/>
+            <div class="dest-overlay">
+              <a href="#contact" class="dest-explore-btn">Explore</a>
+            </div>
+          </div>
+          <div class="dest-info">
+            <div class="dest-top">
+              <h3>Shimla – Manali</h3>
+              <span class="dest-rating"><i class="fas fa-star"></i> 4.7</span>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> Himachal Pradesh</p>
+            <div class="dest-bottom">
+              <span class="dest-price">Starting ₹24,999</span>
+              <span class="dest-days">5 Days</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-card" data-category="beach">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1614082242765-7c98ca0f3df3?w=600&q=80" alt="Kerala" loading="lazy"/>
+            <span class="dest-badge dest-badge-new">New</span>
+            <div class="dest-overlay">
+              <a href="#contact" class="dest-explore-btn">Explore</a>
+            </div>
+          </div>
+          <div class="dest-info">
+            <div class="dest-top">
+              <h3>Kerala</h3>
+              <span class="dest-rating"><i class="fas fa-star"></i> 4.9</span>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> South India</p>
+            <div class="dest-bottom">
+              <span class="dest-price">Starting ₹26,999</span>
+              <span class="dest-days">6 Days</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-card" data-category="beach">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600&q=80" alt="Goa" loading="lazy"/>
+            <div class="dest-overlay">
+              <a href="#contact" class="dest-explore-btn">Explore</a>
+            </div>
+          </div>
+          <div class="dest-info">
+            <div class="dest-top">
+              <h3>Goa</h3>
+              <span class="dest-rating"><i class="fas fa-star"></i> 4.6</span>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> West India</p>
+            <div class="dest-bottom">
+              <span class="dest-price">Starting ₹29,999</span>
+              <span class="dest-days">5 Days</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-card" data-category="heritage">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=600&q=80" alt="Rajasthan" loading="lazy"/>
+            <span class="dest-badge">Best Seller</span>
+            <div class="dest-overlay">
+              <a href="#contact" class="dest-explore-btn">Explore</a>
+            </div>
+          </div>
+          <div class="dest-info">
+            <div class="dest-top">
+              <h3>Rajasthan</h3>
+              <span class="dest-rating"><i class="fas fa-star"></i> 4.8</span>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> North India</p>
+            <div class="dest-bottom">
+              <span class="dest-price">Starting ₹7,800</span>
+              <span class="dest-days">4 Days</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-card" data-category="mountain">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Darjeeling" loading="lazy"/>
+            <div class="dest-overlay">
+              <a href="#contact" class="dest-explore-btn">Explore</a>
+            </div>
+          </div>
+          <div class="dest-info">
+            <div class="dest-top">
+              <h3>Darjeeling – Gangtok</h3>
+              <span class="dest-rating"><i class="fas fa-star"></i> 4.7</span>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> East India</p>
+            <div class="dest-bottom">
+              <span class="dest-price">Starting ₹28,999</span>
+              <span class="dest-days">6 Days</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-card" data-category="beach">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1547439571-1a2e5d2b4a57?w=600&q=80" alt="Andaman" loading="lazy"/>
+            <span class="dest-badge dest-badge-hot">Hot Deal</span>
+            <div class="dest-overlay">
+              <a href="#contact" class="dest-explore-btn">Explore</a>
+            </div>
+          </div>
+          <div class="dest-info">
+            <div class="dest-top">
+              <h3>Andaman Islands</h3>
+              <span class="dest-rating"><i class="fas fa-star"></i> 4.8</span>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> South India</p>
+            <div class="dest-bottom">
+              <span class="dest-price">Starting ₹32,999</span>
+              <span class="dest-days">6 Days</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- International -->
+        <div class="dest-card" data-category="international">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600&q=80" alt="Bali" loading="lazy"/>
+            <span class="dest-badge">Best Seller</span>
+            <div class="dest-overlay">
+              <a href="#contact" class="dest-explore-btn">Explore</a>
+            </div>
+          </div>
+          <div class="dest-info">
+            <div class="dest-top">
+              <h3>Bali, Indonesia</h3>
+              <span class="dest-rating"><i class="fas fa-star"></i> 4.9</span>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> International</p>
+            <div class="dest-bottom">
+              <span class="dest-price">Starting ₹19,999</span>
+              <span class="dest-days">5 Days</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-card" data-category="international">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80" alt="Thailand" loading="lazy"/>
+            <span class="dest-badge dest-badge-hot">Hot Deal</span>
+            <div class="dest-overlay">
+              <a href="#contact" class="dest-explore-btn">Explore</a>
+            </div>
+          </div>
+          <div class="dest-info">
+            <div class="dest-top">
+              <h3>Thailand</h3>
+              <span class="dest-rating"><i class="fas fa-star"></i> 4.8</span>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> International</p>
+            <div class="dest-bottom">
+              <span class="dest-price">Starting ₹26,999</span>
+              <span class="dest-days">6 Days</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-card" data-category="international">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1538948279171-2ae89e5bcbe6?w=600&q=80" alt="Dubai" loading="lazy"/>
+            <div class="dest-overlay">
+              <a href="#contact" class="dest-explore-btn">Explore</a>
+            </div>
+          </div>
+          <div class="dest-info">
+            <div class="dest-top">
+              <h3>Dubai</h3>
+              <span class="dest-rating"><i class="fas fa-star"></i> 4.7</span>
+            </div>
+            <p><i class="fas fa-map-marker-alt"></i> International</p>
+            <div class="dest-bottom">
+              <span class="dest-price">Starting ₹55,000</span>
+              <span class="dest-days">5 Days</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-card" data-category="international">
+          <div class="dest-img-wrap">
+            <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=600&q=80" alt="Singapore" loading="lazy"/>
